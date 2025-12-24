@@ -1,0 +1,4 @@
+public final class lol/mace/patches/routineflow/PremiumKt {
+	public static final fun getPremiumPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
